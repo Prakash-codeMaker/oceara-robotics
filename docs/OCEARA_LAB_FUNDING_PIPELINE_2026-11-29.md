@@ -111,6 +111,23 @@ Links:
 
 Link: https://www.niot.res.in/
 
+### 6. WHOI OceanWorks / Deep Submergence Laboratory — global partnership route
+
+**Fit:** High-quality global underwater-robotics ecosystem and potential formal route for technical scoping, sponsored research, development and later test-facility access. OceanWorks says it works with industry partners on development, testing and deployment, including underwater robotics; its page describes 100+ facilities/testbeds and 475+ industry partners.
+
+**Fit limitation:** Oceara's first use case is hydropower intake inspection in freshwater, not a direct ocean-economy application. This is primarily a technical capability / long-term marine-infrastructure route, not an immediate grant or free test facility.
+
+**Current state:** routing email sent to WHOI's published general information address, `information@whoi.edu`, on 29 Nov 2026 requesting the correct OceanWorks contact and early-stage international-founder pathway. No response or partnership is claimed.
+
+**Ask:** whether an early-stage international venture can request a paid scoping review, appropriate lab referral or later supervised test route; confirm minimum maturity, fees, partner/legal requirements, safety, IP and data terms.
+
+Links:
+- https://www.whoi.edu/oceanworks/
+- https://www2.whoi.edu/site/deepsubmergencelab/
+- https://www2.whoi.edu/site/deepsubmergencelab/engineers/
+
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/69
+
 ### 6. Robert Gordon University — ROV Pool (UK)
 
 **Fit:** potential external test facility if Indian lab access cannot be arranged or a later independent demonstration is useful.
