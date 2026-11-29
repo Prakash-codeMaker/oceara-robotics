@@ -177,3 +177,19 @@ This clarification raises the priority of NOC/IP resolution and centre roster ve
 
 ## Important current-status lesson
 A public application page can remain visible after the official call deadline, or show a stale “open” label. Always use the latest official notice with exact deadline before treating a route as open. This matters for IIM Jammu iTBI, GITAM, Shell E4 and National Startup Awards 6.0.
+
+## Further student-team and future-cycle routes — added 29 Nov 2026
+
+| Additional route | Current facts | Decision |
+|---|---|---|
+| 41. **MATE ROV 2027 — Bengaluru regional** | MATE's 2027 registration is scheduled to open 1 Dec 2026. Bengaluru is listed as an Indian regional host but its date/class schedule is still TBD. World Championship 24–26 Jun 2027. MATE's class and vehicle rules must be checked before building. | Strong ROV-specific student learning route; create team only after faculty and safe tank access. See Issue #99. |
+| 42. **RoboSub 2027** | AUV/autonomy competition, Irvine CA, 10–15 Aug 2027; registration 1 Dec 2026–1 Apr 2027; USD 1,750 fee; min 3 members and at least 75% full-time students. | Technically adjacent but product mismatch (autonomous AUV vs tethered ROV) and expensive. Separate team only with a credible budget. Issue #100. |
+| 43. **RoboBoat 2027** | Autonomous surface-vehicle competition, Sarasota FL, 18–23 Feb 2027; registration deadline 1 Dec 2026; USD 1,500 fee; min 3 members and 75% full-time students. | Not O-01. No application or fee unless a distinct USV team and budget already exist. Issue #100. |
+| 44. **Avinya'27 Energy Startup Challenge** | Official call covered hydro/renewables and energy operations, HSE, digital technologies, AI/ML; top 3 cash awards ₹3L/2L/1L. Requires DPIIT-recognised startup. Deadline was 15 Oct 2026; closed. | High thematic fit, but company gate and closed call. Future-cycle priority after validated PoC and incorporation/DPIIT. Issue #101. |
+| 45. **Design for Bharat Open Challenge 2027** | Indian citizens 18–29; product design; individual/team up to 3; no fee; 500-word note and up to 7 posters. Official page conflicts: banner says registration open, while timeline says 31 Oct 2026 submission; current date is 29 Nov. | Potential product-design showcase for a housing/test fixture, but not an immediate confirmed open call. Seek official clarification before any late submission. Issue #101. |
+
+### Current response audit — 29 November 2026
+No replies had arrived yet to the new 29 Nov emails to KIIT KAINOS, GITAM Innovation Challenge, IIM Jammu iTBI, TAC Challenge, Shell GameChanger, Shell E4, EPRI, Venture Center or Startup Chhattisgarh at the time of this check. This is not a negative decision; wait an appropriate interval and re-check the existing threads before follow-up.
+
+### National Startup Awards 6.0 correction
+Official PIB notice says NSA 6.0 applications, including Student Innovator/Aspiring Entrepreneur, opened 27 Oct and closed **20 Nov 2026**. The Startup India web page remains visible and shows student-category information, but do not interpret that as a late application window. For 18+ students, the Emerging Entrepreneurs subcategory lists ₹6L winner / ₹3L runner-up within the ₹25L total student prize pool; the programme envisages 5–7 State/UT nominations. Track the next edition and state nomination pathway. Issue #98.
