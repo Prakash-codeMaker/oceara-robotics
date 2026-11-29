@@ -146,6 +146,19 @@ Link: https://www.rgu.ac.uk/life-at-rgu/learning-facilities/engineering-faciliti
 - **Current blocker:** find a relevant centre accepting applications; verify project expenses, competitive process, funding caps and team/IP/NOC terms.
 - **Next step:** approach the PMU and selected named PCs/APCs. Do not submit a generic application without a live centre route.
 
+#### Important NIDHI PRAYAS 2.0 centre-status clarification (29 Nov 2026)
+
+The official PRAYAS 2.0 home page says the call for incubators to apply as PRAYAS Centres / Advance PRAYAS Centres ran **19 May–30 June 2026**. The published centre directory currently displays the **PRAYAS 1.0** list, where most calls are marked closed; it is not a definitive live list of PRAYAS 2.0 applicant centres. Therefore the individual innovator route is valid in principle, but we must identify the actual selected / currently active 2.0 PC/APC and its intake before treating it as actionable.
+
+Sources:
+- PRAYAS 2.0 home / incubator call: https://nidhi-prayas.org/
+- PRAYAS centre directory (clearly labelled version 1.0): https://nidhi-prayas.org/prayascenters/
+- Individual innovator eligibility: https://nidhi-prayas.org/innovators/
+
+MaDeIT at IIITDM Kancheepuram is the one visible portal entry marked "Open" in the PRAYAS 1.0 directory, and its own site still describes an individual PRAYAS application route and a NIDHI-EIR fellowship / digital-fabrication-lab access. However, the pages are undated / historically maintained; this may be a legacy PRAYAS 1.0 route. An email was sent to `incubation_madeit@iiitdm.ac.in` on 29 Nov to confirm current intake, version, student / external-college NOC, IP and lab-access requirements. No application is submitted.
+
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/70
+
 ### B. DSIR-PRISM Phase I — Priority A, category decision pending
 
 - **Instrument:** government grant for individual innovators / startups subject to the scheme's rules and state nodal-centre process.
