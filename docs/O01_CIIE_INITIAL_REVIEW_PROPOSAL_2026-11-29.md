@@ -81,7 +81,7 @@ The figures below are planning estimates previously shared for a bounded discove
 | Contingency | 1,000 |
 | **Total requested planning ceiling for Phase A** | **25,000** |
 
-Later integrated demonstrator: the founder has used an indicative planning envelope of approximately INR 10,00,000 for a later integrated vehicle build and controlled-water validation. This is a separate, unquoted planning target, not part of the Phase A INR 25,000 experiment and not a purchase request to REP. It must be rebuilt from engineering-approved requirements and comparable supplier quotations before any formal funding request.
+Later integrated demonstrator: the founder has used an indicative planning envelope of approximately INR 10,00,000 for a later integrated vehicle build and controlled-water validation. This is a separate, unquoted planning target, not part of the Phase A INR 25,000 experiment and not a purchase request to CIIE. It must be rebuilt from engineering-approved requirements and comparable supplier quotations before any formal funding request.
 
 ## 7. Safety, boundaries and support requested
 
