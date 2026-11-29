@@ -112,3 +112,45 @@ Score each route out of 5 on:
 - MATE ROV regional registration: https://materovcompetition.org/register-regionals
 
 *This is an opportunity map, not a claim that all 30 are currently open or that the founder is eligible for all of them. Programme pages and partner intake status should be rechecked before every submission.*
+
+
+## Added Chhattisgarh route — 29 November 2026
+
+The official MeitY TIDE 2.0 list includes **AIC@36INC, Raipur**. Its current website describes a Fab Lab, co-working, mentorship, market linkages, funding and government support. Its exact current pre-incorporation intake, fabrication capability, technical access, fees and residency/registration terms still need confirmation.
+
+**New direct follow-up sent to AIC@36INC** in the existing 20 November thread. Asked whether a Pune-based student founder originally from Bhilai can apply before incorporation, whether genuine Chhattisgarh company/operating presence is required, and what the Fab Lab can actually do for O-01 mechanical/electronics work. No access or acceptance is claimed.
+
+Official sources:
+- TIDE 2.0 incubator list: https://msh.meity.gov.in/tide/incubatorslist
+- 36INC facilities and incubation: https://36inc.in/
+- 36INC incubation application page: https://36inc.in/incubation-registration.php
+- AIM 36INC profile: https://aim.gov.in/selected-atal.php
+
+**New Chhattisgarh state-policy route:** the official Startup Chhattisgarh portal describes seed-fund assistance of up to ₹10 lakh for a startup with a validated PoC, subject to at least three months in a state-recognised incubator and a formal incubator recommendation. The state policy page requires DPIIT recognition and a registered office and operations in Chhattisgarh for startup benefits. This is a **post-incorporation / post-PoC** route, not money for an individual at current concept stage. A separate eligibility enquiry was sent to startup.cg@gov.in on 29 November asking about idea-stage paths, student-outside-state eligibility, state base/operations requirements and future department problem statements.
+
+Official policy/portal:
+- https://invest.cg.gov.in/startup
+- https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Chhattisgarh-state-policy.html
+
+Do not register the company in Chhattisgarh just for a headline subsidy. First establish whether the venture will genuinely operate there and whether the incubation, IP, founder-time and eligibility terms make strategic sense.
+
+## NIDHI-PRAYAS 2.0 centre-list clarification — 29 November 2026
+
+The public PRAYAS centre directory currently linked from the older listing explicitly labels itself **NIDHI-PRAYAS 1.0** and shows its displayed centre calls as closed. It must not be cited as a live list of PRAYAS 2.0 PC/APC intake.
+
+The current NIDHI-PRAYAS 2.0 homepage states that an incubator-only call to establish PCs/APCs ran **19 May–30 June 2026**. The individual innovator page explains the grant and NOC/IP eligibility, but the public page does not currently expose a complete named list of selected 2.0 PCs/APCs with live individual intake windows. Keep the PMU request for the final selected PC/APC roster and which centres currently accept individuals as the gating step.
+
+Official pages:
+- 2.0 homepage: https://nidhi-prayas.org/
+- Individual innovator eligibility: https://nidhi-prayas.org/innovators/
+- Older 1.0 centre directory: https://nidhi-prayas.org/prayascenters/
+
+Important 2.0 rules:
+- Individual innovators without a company can apply; minimum age 18 and Indian citizenship.
+- A full-time student/employee must submit an institutional NOC explicitly permitting the project and confirming project-generated IP vests entirely with the innovator/startup.
+- A selected individual is encouraged to incorporate a DPIIT-registered startup within 6–8 months.
+- A rejected APC application at PLMC stage cannot later be submitted to a standard PC.
+- Funding is released on milestone/tranche basis; grant support is not equity. Incubators cannot take equity in exchange for services provided under the PRAYAS grant itself.
+- Physical hardware/PoC is in scope; pure software/service/student-internship funding is not.
+
+This clarification raises the priority of NOC/IP resolution and centre roster verification before any application.
