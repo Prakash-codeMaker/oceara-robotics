@@ -291,6 +291,23 @@ Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/73
 
 Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/74
 
+### 10. NITTTR Chennai / Aazhi Research Laboratory — underwater ROV review and controlled-water test enquiry
+
+**Fit:** Strong India-based technical lead. The official NITTTR Chennai faculty directory lists Dr. S. Sakthivel Murugan with expertise in underwater communication, underwater signal and image processing, underwater sensors, hybrid energy harvesting, ROVs and AUVs. The associated Aazhi Research Laboratory site describes underwater acoustics, marine sensing, subsea systems, test-tank facilities, technical training and collaboration/consultancy.
+
+**Contact:** Dr. S. Sakthivel Murugan — sakthivels@nitttrc.edu.in; lab contact published on Aazhi page: orl@nitttrc.ac.in.
+
+**Caveat:** the separate UWARL-SSN website appears to describe a lab at SSN from before Dr. Murugan moved to NITTTR in Sep 2024. Do not assume the old SSN tank is currently administered by NITTTR. Confirm the exact present location, facility ownership, access route and operating status before any test planning.
+
+**Contact log — 29 Nov 2026:** email sent to Dr. Murugan, copying the published lab address, requesting O-01 technical review, current tank / facility status, external undergraduate access, fees, safety, possible consultancy/collaboration and relevant next steps. Gmail accepted the message; no reply or access is claimed.
+
+Official links:
+- https://www.nitttrc.ac.in/nitttr/research_faculties.php
+- https://www.nitttrc.ac.in/nitttr/electronics.php
+- https://www.sakthivelmurugan.com/
+
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/75
+
 ## Individual founder research access — not company funding
 
 ### MBARI Summer Internship 2027
