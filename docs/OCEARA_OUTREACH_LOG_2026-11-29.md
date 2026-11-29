@@ -17,7 +17,7 @@ This is a factual activity log, not a traction statement. A sent email is not a 
 | 4 | dir_elect@hppcl.in | HPPCL | Route request to suitable project O&M / hydro-mechanical / dam-safety engineer | Sent 29 Nov; awaiting response |
 | 5 | liaison.delhi@sjvn.nic.in | SJVN Liaison Office | Route to hydro-project operations / hydro-mechanical maintenance | Sent 29 Nov; awaiting response |
 | 6 | info@tridentdiving.co.in | Trident Diving Solutions | Practitioner feedback on diver-led / ROV workflows and inspection records | Sent 29 Nov; awaiting response |
-| 7 | info@skccsubsea.in | SKCC Subsea | Practitioner feedback on hydropower dam inspection and ROV workflows | Sent 29 Nov; awaiting response |
+| 7 | info@skccsubsea.in | SKCC Subsea | Practitioner feedback on hydropower dam inspection and ROV workflows | **Replied 29 Nov:** Director Rajanikant Singh invited Prakash to call +91 73910 80781; thank-you / scheduling reply sent. Interview not yet conducted. [Issue #76](https://github.com/Prakash-codeMaker/oceara-robotics/issues/76) |
 | 8 | info@tritvadiving.com | Tritva Diving | Practitioner feedback on underwater video, survey and inspection evidence workflows | Sent 29 Nov; awaiting response |
 
 ### Warm operator introduction
@@ -51,6 +51,10 @@ Two earlier messages to info@sjvn.nic.in bounced with a 550 address-not-found er
 - **iHub-AWaDH, IIT Ropar:** Dr Shreya Sharma replied on 23 Nov and looped in the Startup Team for preliminary review and an initial online discussion if appropriate. A detailed follow-up was sent on 24 Nov and a further follow-up on 27 Nov. No selection, funding or meeting confirmation is claimed.
 - **IIT Madras Marine Autonomous Vehicles Lab / Prof M.A. Atmanand:** existing technical review correspondence and a proposed meeting exist. Confirm whether the discussion actually took place before sending another follow-up. A WhatsApp number was provided by the professor for quick communication, with an explicit instruction not to call without checking first; no call or WhatsApp has been made by this log.
 - **NITTTR / NIDHI / MaDeIT / other threads:** new enquiries above must not be duplicated until a response or a reasonable follow-up interval.
+
+### First new practitioner response — SKCC Subsea (29 Nov 2026)
+
+Rajanikant Singh, Director (Civil & Marine Engineering), replied that SKCC would share its experience and invited Prakash to call him at **+91 73910 80781**. A thank-you / scheduling reply has been sent on the same thread. The call has not been placed and no interview has yet occurred. See [Issue #76](https://github.com/Prakash-codeMaker/oceara-robotics/issues/76).
 
 ## C. Next steps and follow-up discipline
 
