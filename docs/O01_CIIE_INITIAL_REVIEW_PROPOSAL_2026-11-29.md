@@ -1,6 +1,7 @@
 # Oceara Robotics — O-01 technical proposal for CIIE IIT (ISM) initial review
 
 **Prepared:** 27 November 2026  
+**CIIE adaptation:** 29 November 2026  
 **Applicant:** Prakash Chand Jain — Founder / individual student innovator  
 **Academic status:** Full-time undergraduate B.Tech student in Information Technology at Bharati Vidyapeeth College of Engineering, Pune  
 **Venture status:** Oceara Robotics is not yet incorporated; no DPIIT Startup Recognition certificate is held at present.  
