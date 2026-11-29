@@ -76,6 +76,18 @@ The strongest strategy is not to chase the largest headline award before having 
 - India NDE directory: https://unfccc.int/ttclear/support/national-designated-entity.html
 - **Action taken:** eligibility enquiry sent to js.ia-moefcc@gov.in, copying ctcn@un.org, on 29 November 2026. Message ID: 1a22743dc82fc922. Awaiting response.
 
+### A7. EPRI Incubatenergy Labs 2027 — paid utility demonstrations
+- **Status:** currently open; application deadline 8 January 2027.
+- **Why it is unusually relevant:** the 2027 challenge explicitly seeks innovations for reliable/resilient grid infrastructure, asset life extension, aging assets/capacity, integrated asset health and condition-based maintenance, and scalable autonomous inspection programmes. A tethered ROV for hydropower intake inspection is adjacent to this asset-health / inspection need, although the specific participating utilities and application interpretation must be confirmed.
+- **Commercial model:** not a cash prize. The route is selection to Pitch Day (around 20 startups), then scoping and contracting with EPRI and interested utilities. Selected projects can receive paid 8–16 week demonstrations in summer 2027. Pitch invitation alone does not guarantee a funded demo; funding is scoped and negotiated per project.
+- **Readiness gate:** EPRI's 2026 FAQ says it typically seeks TRL 6–8 demonstration-ready solutions, but may consider earlier-stage technologies for lab testing based on utility interest. The 2027 page is open to solutions outside stated categories when they deliver meaningful utility value. O-01 currently has no physical prototype, so application risk is high; the best approach is to ask whether a lab-only design/feasibility study or staged camera/lighting experiment can be considered.
+- **Geography/company gate:** 2026 FAQ says non-US startups can apply and past cohorts included overseas companies, but the exact 2027 incorporation and contracting terms should be confirmed. Do not assume an unincorporated Indian individual can receive a paid pilot contract.
+- **Application should focus on:** a safe controlled-water test plan; inspection-video evidence workflow; operator-defined use case; design review and a narrowly scoped lab demonstrator rather than a promise of live dam deployment.
+- **Official 2027 challenge:** https://epri.brightidea.com/2027IncubatenergyLabsChallenge
+- **Official programme:** https://labs.incubatenergy.org/
+- **Evidence for typical paid-demo budget:** EPRI's programme brochure describes typical incremental demo funding in the US$50k–150k range; this is historical/typical programme information, not a guaranteed 2027 award amount.
+- **Action already taken:** eligibility/fit email sent on 29 November 2026 to labs@incubatenergy.org, cc SChavez@epri.com (Gmail thread ID 1a2267d7f466d739). Asked about Indian/unincorporated eligibility, readiness threshold, non-US utility partnerships, demonstration requirements, applicant costs and IP. No reply recorded yet. Do not send a duplicate.
+ 
 ## 3. Strong future-cycle programmes and larger partnership funding
 
 ### B1. PUB Singapore Global Innovation Challenge
@@ -145,6 +157,15 @@ The strongest strategy is not to chase the largest headline award before having 
 - **Eligibility/focus:** applicants worldwide, but 5th call focuses on marine pollution/plastics reduction, marine ecosystem restoration and sustainable blue economy, with priority direct benefits for Bangladesh, Indonesia, the Philippines, Thailand and Viet Nam.
 - **Oceara fit:** low for current freshwater hydropower use-case and India-only implementation. Do not pivot into ocean conservation solely to chase funding. Could matter only if a distinct marine inspection product is later developed with direct benefit in a target country.
 - Official: https://www.undp.org/press-releases/innovators-wanted-undp-launches-usd-1-million-global-challenge-healthier-ocean
+
+### B9. The Liveability Challenge (Singapore) — major future-stage prize, not a current call
+- **Correction/current status:** the currently documented ninth edition is **The Liveability Challenge 2026**, not an open 2027 call. The official website says submissions closed on 23 February 2026 and finalists were selected for the May 2026 finale. Do not use the circulating 12 February 2027 deadline or claim 2027 applications are open unless a new official call is published.
+- **Potential funding:** the 2026 challenge offered S$1 million grants to top solutions, up to S$2 million development support for Decarbonisation finalists through A*STAR, and additional support/investment routes. Future editions may differ.
+- **Critical stage gate:** official FAQ explicitly requires TRL 6+ and an achieved proof of concept, with laboratory-validated components. Projects may be based anywhere but must apply to Singapore and cities along the tropical belt.
+- **Oceara fit:** not eligible today. Treat as an 18–30 month watchlist target after a physical demonstrator and laboratory validation, and only if the project can show a relevant climate/liveability impact and applicable Singapore use case.
+- Official site: https://www.theliveabilitychallenge.org/
+- General FAQ: https://www.theliveabilitychallenge.org/faq/general
+- Submission FAQ: https://www.theliveabilitychallenge.org/faq/submission
 
 ### B8. Water Breakthrough Challenge (UK)
 - **Status:** next application status not confirmed in this review.
