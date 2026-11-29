@@ -72,3 +72,15 @@ Rajanikant Singh, Director (Civil & Marine Engineering), replied that SKCC would
 - Kapsa Marine's public contact page provides phone numbers and a web inquiry form but no verified email address in the source reviewed; no form has been submitted.
 - The browser-form automation attempt for Kapsa did not start due to insufficient browser-service wallet balance. No contact attempt is represented as successful.
 - Email send acceptance by Gmail is not proof of final delivery, reading or response. Delivery status should be checked again before follow-up.
+
+
+### Additional route expansion — 29 Nov 2026
+- **VIIT / MSME Host Institute:** Replied to Dipti Pandit's 25 Nov invitation; requested an online meeting and two or three available slots. No time invented and no meeting confirmed.
+- **Venture Center Ignition:** New email sent to Dr Mugdha Lele (Head, Pre-incubation & Learning), cc Ms Niruta Killedar. Asked about its pre-incorporation Ignition category, NOC/IP, time commitment, fees and PoC/fabrication support. No response yet.
+- **EPRI Incubatenergy Labs 2027:** New eligibility/pre-screen enquiry sent to labs@incubatenergy.org, cc SChavez@epri.com. Asked about India-based individual founder eligibility, minimum technical readiness, non-US utility partner, paid demo and IP/contract terms. No response yet. Official portal lists application deadline 8 Jan 2027.
+- **BVCOE / MSME Host Institute / NOC:** Replied in the existing Dr Rajesh Prasad thread, noting BVCOE's listing as Host Institute #362 and asking whether O-01 can be routed through the college's MSME Incubation Scheme while the separate NOC/IP review is pending.
+- **AIC@36INC / TIDE 2.0:** Follow-up sent in the existing thread to ajiteshpandey@36inc.in; asked about external student/pre-incorporation eligibility, whether Chhattisgarh base/residency is required, and actual Fab Lab capabilities. No response yet.
+- **Startup Chhattisgarh policy:** New enquiry sent to startup.cg@gov.in asking about idea-stage route for an individual, out-of-state student founder eligibility, Chhattisgarh operational requirements and the up-to-₹10L post-PoC seed fund process. No response yet.
+
+### NIDHI PRAYAS 2.0 directory audit — 29 Nov 2026
+The centre list linked from the public PRAYAS portal explicitly labels itself NIDHI PRAYAS 1.0 and displays old call statuses as closed. The current 2.0 homepage says the incubator-only PC/APC selection call ran 19 May–30 June 2026, but the public current pages do not show a complete 2.0 PC/APC directory with live innovator intake windows. Do not treat old 1.0 centre entries as active 2.0 application sites. The PMU request for the selected PC/APC roster remains open in Issue #66.
