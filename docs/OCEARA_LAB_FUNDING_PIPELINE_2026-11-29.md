@@ -371,3 +371,29 @@ Before any application:
 ## Update log
 
 - **29 Nov 2026:** opened consolidated lab / funding pipeline; elevated CSIR-CMERI shallow basin and URASG; identified NIDHI PRAYAS 2.0 as an individual-innovator route; preserved existing IITM and AWaDH threads; added HAX, NIOT, RGU and international student-research routes with eligibility / status caveats.
+
+
+## Additional regional incubation and state-policy routes — 29 Nov 2026
+
+### AIC@36INC, Raipur — TIDE 2.0 / Fab Lab / incubation
+- Official MeitY TIDE 2.0 directory lists AIC@36INC, Raipur.
+- 36INC's current website lists a Fab Lab, co-working, mentorship, market linkages, funding and government support.
+- An initial enquiry was sent 20 Nov and a project-scope correction on 21 Nov. A more specific follow-up was sent 29 Nov in the same thread asking about external student/pre-incorporation eligibility, real Chhattisgarh base requirements, current intake and actual Fab Lab machinery / electronics / test capabilities.
+- The founder is currently studying in Pune, so no relocation/incorporation commitment should be made until actual programme terms and local operational requirements are confirmed.
+
+Official references: https://msh.meity.gov.in/tide/incubatorslist | https://36inc.in/ | https://36inc.in/incubation-registration.php
+
+### Startup Chhattisgarh Innovation & Startup Promotion Policy 2025–30
+- Official portal describes seed-fund assistance up to ₹10 lakh for a startup with a validated PoC, after at least three months of incubation in a state-recognised incubator and an incubator recommendation.
+- The state policy's startup benefits appear to require DPIIT recognition and registered office/operations in Chhattisgarh. This is a post-incorporation, post-PoC route—not current individual concept-stage prototype funding.
+- A fresh enquiry was sent to startup.cg@gov.in on 29 Nov asking about any idea-stage individual route, out-of-state enrolled student eligibility, state-base requirements and upcoming government water/energy infrastructure problem statements.
+
+Official reference: https://invest.cg.gov.in/startup
+
+### EPRI Incubatenergy Labs 2027
+The official 2027 portal currently lists 8 January 2027 as application deadline and a path from application to utility pitch, scope/contract and paid 8–16 week demonstration in summer 2027. This is a potentially valuable paid validation route but the project is pre-prototype and the programme frames applicants as startups. Email was sent 29 Nov to ask if an Indian unincorporated founder, a pre-prototype solution and a non-US utility partner can be eligible. No application has been submitted.
+
+Official reference: https://epri.brightidea.com/2027IncubatenergyLabsChallenge
+
+### NIDHI PRAYAS 2.0 centre list
+The public directory at https://nidhi-prayas.org/prayascenters/ explicitly shows NIDHI PRAYAS 1.0 and closed calls. The current 2.0 homepage says an incubator-only call to create PC/APCs ran 19 May–30 June 2026. The programme portal confirms individual innovator eligibility and NOC/IP terms, but a full named 2.0 PC/APC list with open individual intake is not currently visible. Request the final 2.0 selected centre list from the PMU before sending further applications. See Issue #66.
