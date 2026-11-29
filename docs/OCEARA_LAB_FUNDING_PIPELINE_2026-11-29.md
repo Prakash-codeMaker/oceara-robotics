@@ -29,6 +29,19 @@ Public people listed on official CMERI pages:
 
 **Next action:** send one tailored request to the group head, optionally copying one relevant technical scientist; ask for the right facility booking route. Do not send multiple generic messages to the same group.
 
+
+#### CSIR-CMERI paid internship 2026–27 — deadline 7 December 2026
+
+The current official notice offers two paid internships, ₹7,000/month for up to 180 days, tentatively starting in the first week of January 2027. Project GAP-248912 concerns modelling/simulation (including CFD), a launching-mechanism simulation/control framework and wireless-power-transfer conceptualisation. It names Dr Ranjit Ray (`rray.cmeri@csir.res.in`) as the application/clarification contact.
+
+**Eligibility gate:** B.E./B.Tech. applicants must have completed at least their third year in Mechanical, Mechatronics, Electronics, Computer Science, Robotics/Automation or an equivalent discipline, CGPA at least 7.0, regular full-time status and no backlogs. A college NOC and academic records are required. There are no travel or DA allowances; food/accommodation are at the student's cost, and accommodation is availability-dependent.
+
+**Current status:** inquiry sent to Dr Ray on 29 Nov asking whether B.Tech IT is accepted as equivalent and whether the third-year requirement means already completed by the application deadline. Do not apply unless both conditions and the student's actual academic record meet the notice. If ineligible, the URASG technical / shallow-basin route remains separately useful.
+
+Official notice: https://www.cmeri.res.in/sites/default/files/announcement/Notification-Paid-Intern_CMERI.pdf  
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/68
+
+
 ### 2. NIDHI PRAYAS 2.0 — individual innovator route
 
 **Fit:** Potentially the most directly relevant non-dilutive prototype route because the official individual-innovator page says an innovator without a startup can apply, if eligibility and IP conditions are met.
