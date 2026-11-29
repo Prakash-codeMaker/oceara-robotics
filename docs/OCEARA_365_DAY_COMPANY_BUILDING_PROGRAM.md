@@ -139,6 +139,7 @@ First engage reviewers and scoped collaborators. Test working compatibility thro
 
 ### Days 1–15: unlock the path
 - Request a technical review and shallow-basin access / pricing discussion from CSIR-CMERI URASG.
+- Check CSIR-CMERI paid internship eligibility before the 7 Dec 2026 deadline (Issue #68); apply only if the academic-year and discipline requirements are confirmed.
 - Resolve whether any open NIOT student challenge or team route still accepts applications; separately ask the appropriate underwater-systems researcher for a technical referral.
 - Continue existing AWaDH and IIT Madras threads carefully; check calendar and inbox before sending any more messages.
 - Identify active NIDHI PRAYAS 2.0 PCs/APCs with robotics / ocean / water / mechatronics capability; ask the PMU and centres about individual innovator intake.
