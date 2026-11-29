@@ -128,6 +128,27 @@ Links:
 
 Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/69
 
+### 7. University of Plymouth — Autonomous Systems Test Laboratory + Smart Sound Connect Subsurface
+
+**Route A: Controlled-water lab.** The Autonomous Systems Test Laboratory explicitly supports underwater and teleoperated robots. Its published capabilities include a still-water tank for marine/inshore applications, motion capture and a controlled test environment; it invites external organisations to view or book the facility through ipandcommercial@plymouth.ac.uk.
+
+**Route B: Later marine testbed.** Smart Sound Connect Subsurface is a real-world subsea testing and demonstration environment for vehicle positioning, tracking, telemetry and sensing. It expressly seeks additional R&D partners. Mr Aaron Barrett (Lecturer in Autonomy) is the named contact.
+
+**Fit limitation:** O-01 is a pre-prototype freshwater hydropower inspection concept. The tank may be a useful future controlled test environment; SSCS is a later-stage marine testbed, not an immediate first-alpha route.
+
+**Contact log — 29 Nov 2026:** two tailored emails sent:
+- ipandcommercial@plymouth.ac.uk — external tank access, pre-prototype scoping, costs, lead time, safety and eligibility.
+- aaron.barrett@plymouth.ac.uk — future SSCS partner route, maturity, tracking / telemetry, safety and partner conditions.
+
+No access or collaboration is claimed. Wait for written process and quotes before travel, equipment shipment or payment.
+
+Official links:
+- https://www.plymouth.ac.uk/facilities/autonomous-systems-test-laboratory
+- https://www.plymouth.ac.uk/research/smart-sound-connect-subsurface
+- https://www.plymouth.ac.uk/staff/aaron-barrett
+
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/72
+
 ### 6. Robert Gordon University — ROV Pool (UK)
 
 **Fit:** potential external test facility if Indian lab access cannot be arranged or a later independent demonstration is useful.
