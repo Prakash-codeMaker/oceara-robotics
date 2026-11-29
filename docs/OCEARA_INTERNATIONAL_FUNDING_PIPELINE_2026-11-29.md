@@ -88,6 +88,34 @@ The strongest strategy is not to chase the largest headline award before having 
 - **Evidence for typical paid-demo budget:** EPRI's programme brochure describes typical incremental demo funding in the US$50k–150k range; this is historical/typical programme information, not a guaranteed 2027 award amount.
 - **Action already taken:** eligibility/fit email sent on 29 November 2026 to labs@incubatenergy.org, cc SChavez@epri.com (Gmail thread ID 1a2267d7f466d739). Asked about Indian/unincorporated eligibility, readiness threshold, non-US utility partnerships, demonstration requirements, applicant costs and IP. No reply recorded yet. Do not send a duplicate.
  
+### A8. Emergent Ventures (Mercatus Center, George Mason University) — unusually flexible individual grant
+- **Status:** rolling / application portal available; worldwide applicants; a dedicated India funding tranche exists.
+- **Who can apply:** individuals age 13+; no company-incorporation requirement stated. The grant programme supports unusually ambitious, highly scalable “zero-to-one” ideas for positive social change. It expressly permits for-profit projects.
+- **Funding:** there is no typical grant range or published cap on the application page; grant sizes are project-specific. Do not quote a standard award amount.
+- **Application design:** maximum 1,500-word proposal. The form asks for personal story, a widely accepted view the applicant agrees with, the idea/problem, novelty, budget, time commitment and partners.
+- **Critical rule:** Emergent Ventures says it no longer accepts AI-written applications and may reject content written by AI beyond proofreading. The founder must write the actual proposal in their own words. Do not paste an AI-generated submission.
+- **Oceara fit:** worth a careful, personally authored application if the founder can make a strong case that a low-cost, repeatable underwater inspection capability could improve maintenance access/reliability for hydropower assets in India and similar infrastructure markets. Explain the exact current pre-prototype stage and a modest, auditable first milestone. This is discretionary and highly competitive, not a predictable product grant.
+- Official programme: https://www.mercatus.org/emergent-ventures
+- Application: https://mercatus.tfaforms.net/5099527
+
+### A9. Breakthrough Energy Fellows — Explorer pathway (not the Innovator Fellowship)
+- **Status:** 2027 Explorers are described as reviewed/accepted on a rolling basis; the main Cohort 7 Innovator/Explorer concept-paper deadline of 2 November 2026 has passed, so confirm the live Explorer intake path before preparing a full submission.
+- **Funding:** approximately US$50,000–250,000 for research and development, including lab/office space, equipment, supplies, technical consultants and personnel; 10% overhead cap. Explorers can keep their existing role, work from anywhere, and generally participate for about one year on agreed technical milestones.
+- **Stage/geography:** Explorer FAQ says TRL 0–2 and explicitly welcomes international applicants; projects are typically led by scientists at university labs or research institutions. A student founder may therefore need a qualified research PI/host rather than apply alone — this is being clarified.
+- **Very high impact gate:** the FAQ says Explorer projects must demonstrate potential to reduce CO2 emissions by at least 500 million tonnes at scale (and its current application overview also mentions adaptation to climate change). This is an extremely demanding requirement. Do not claim O-01 meets it without an independent, defensible system-level impact model. A case based only on an ROV inspecting one dam is not enough.
+- **Oceara fit:** high financial potential but low base-case probability. It might become plausible only through a research-led thesis on hydropower asset reliability/adaptation at a large, quantified fleet level, with utility evidence and an independent energy/climate impact assessment.
+- **Action already taken:** enquiry sent to information@befellows.org on 29 November 2026 asking about student-lead eligibility, research host requirement, TRL0–2 concept maturity, climate threshold/adaptation and live 2027 Explorer intake. Gmail thread ID 1a22749f5c4a6da8. No reply recorded yet.
+- Official programme: https://apply.breakthroughenergy.org/
+- Explorer FAQ: https://apply.breakthroughenergy.org/res/p/FAQ1/
+
+### A10. Thiel Fellowship — individual, high-stakes long-horizon funding route
+- **Status:** accepts applications year-round; no deadline on the official FAQ.
+- **Funding:** US$250,000 over two years, no equity taken.
+- **Eligibility:** age 22 or younger and no university degree; an applicant may initially still be enrolled in college and may apply alone. A complete prototype is not mandatory, but the applicant must show meaningful progress toward a concrete vision.
+- **Non-negotiable trade-off:** anyone selected must leave their university programme to accept the Fellowship. It is not compatible with simply continuing a normal B.Tech degree.
+- **Oceara fit:** potentially meaningful for a founder who independently decides that building the company full-time is more important than completing the degree. Do not apply or accept on the assumption that enrolment can continue.
+- Official FAQ: https://thielfellowship.org/faq/
+
 ## 3. Strong future-cycle programmes and larger partnership funding
 
 ### B1. PUB Singapore Global Innovation Challenge
@@ -172,6 +200,13 @@ The strongest strategy is not to chase the largest headline award before having 
 - **Fit:** monitor only with a UK water-company/utility partner and eligible UK delivery consortium. Do not assume an India-based pre-incorporation startup can apply directly.
 - **Action:** revisit once a specific round and international partner eligibility are published.
 
+### Additional current-cycle calls reviewed and screened
+- **Allianz x Social Shifters MoveNow Challenge (deadline 18 December 2026):** US$5,000 or US$10,000 grants across youth-led Financial Confidence, Health Gap, and Community-Led Climate Resilience categories; global 18–30 founders. The official rules require the project to already be delivering measurable social/environmental outputs and to be rooted in communities. O-01 has no field deployment or measured community outcomes yet, so do not claim fit today. Could be reconsidered only after a genuine community/utility programme demonstrates impact. Official: https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/
+- **Hello Tomorrow Global Challenge 2026–27 (listed deadline 30 November 2026):** deep-tech track includes Maritime, Industrial AI & Robotics, Energy, Climate Tech and Sustainable Construction/Infrastructure; worldwide, no incorporation required at application, but at least two people on the team and scientific validation/PoC/prototype or active production are expected. Winning money is not paid to an unincorporated team until incorporation. However, the current official Challenge page displayed “Applications are closed” at the time checked, despite listing 30 November as deadline in current search indexing. With a solo/pre-prototype application there is no credible basis to rush; only revisit if the portal is genuinely accepting entries and a real two-person team plus evidence exists. Official FAQ: https://hello-tomorrow.org/faq-global-challenge/
+- **Start Up Energy Transition Award 2027:** deadline 30 November 2026, international companies, €10,000 per category winner; hydropower and physical asset management are explicitly within its Clean Energy & Storage category. But terms require an already implemented product/service, manufactured product or existing prototype, and a company; ideas without a concrete prototype are not eligible. O-01 is pre-prototype and unincorporated, so do not submit. Official rules: https://www.startup-energy-transition.com/app/uploads/2026/11/SET-Award-2027-Terms-Conditions.pdf
+- **O-CEI Horizon Europe 2nd Open Call:** up to €200,000 per project shared by a tech-provider SME and real-site end user, deadline 14 January 2027. It is not available to an Indian applicant: both consortium members must be established in EU Member States, eligible OCTs or Horizon Europe Associated Countries. It also requires pre-existing cloud/edge/IoT infrastructure, data and adoption of the O-CEI platform/orchestrator. Do not spend time attempting to route around territorial and technical eligibility. Official: https://o-cei.eu/second-open-call/
+- **The Liveability Challenge:** a third-party listing showed a “2027” deadline, but the official competition website and FAQ currently document the 2026 edition, which closed 23 February 2026, and require TRL 6+ with an achieved proof of concept. No official 2027 open call or 12 February 2027 deadline was verified. The report's B9 section is the controlling correction; next cycle only.
+
 ## 4. Attractive but not a current target / exclude for now
 
 - **Global Innovation Fund:** do not treat as open until official intake and country/sector acceptance are confirmed. An impact-driven water-access proposition is not the same as an underwater hydropower ROV.
@@ -248,6 +283,15 @@ All figures must come from actual quotes and a bill of materials. Do not manufac
 - Do not pay application or competition fees unless official rules, eligibility and budget are confirmed.
 - Treat prizes, technical assistance, access, travel support and direct grant funding as different kinds of support.
 
+- Emergent Ventures: https://www.mercatus.org/emergent-ventures
+- Emergent Ventures application: https://mercatus.tfaforms.net/5099527
+- Breakthrough Energy Fellows / Explorer: https://apply.breakthroughenergy.org/
+- Breakthrough Energy Explorer FAQ: https://apply.breakthroughenergy.org/res/p/FAQ1/
+- Thiel Fellowship FAQ: https://thielfellowship.org/faq/
+- Allianz x Social Shifters MoveNow: https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/
+- Hello Tomorrow Global Challenge FAQ: https://hello-tomorrow.org/faq-global-challenge/
+- SET Award 2027 rules: https://www.startup-energy-transition.com/app/uploads/2026/11/SET-Award-2027-Terms-Conditions.pdf
+- O-CEI 2nd Open Call: https://o-cei.eu/second-open-call/
 ## Official source register
 - SNSF/DST Explore call PDF: https://www.snf.ch/media/en/cuslO2edzZuYNsMH/Call_Document_Explore.pdf
 - SNSF Indo-Swiss framework: https://www.snf.ch/en/TjVeO4hRkenhlX6J/news/closer-cooperation-with-india
