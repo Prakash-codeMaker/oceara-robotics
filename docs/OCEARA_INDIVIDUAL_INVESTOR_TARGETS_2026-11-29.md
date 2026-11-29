@@ -148,7 +148,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** Speciale Invest's official founder application route; request feedback on stage fit, not an immediate cheque.  
 **Evidence:** https://shizune.co/investors/profile/vishesh-rajaram ; https://dealroom.co/companies/cynlr/ ; https://dealroom.co/companies/galaxeye/
 
-### 15. Naval Ravikant — 90/100
+### 15. Naval Ravikant — 76/100
 **Type:** individual angel investor.  
 **Evidence:** recorded investment history includes Matician Seed (robotics) and The ePlane Company pre-Series A / Series B.  
 **Why this is relevant:** rare individual with direct exposure to Indian robotics and advanced aviation hardware, and access to a global investor/founder network.  
@@ -156,7 +156,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best Oceara angle:** only approach with a strong technical co-founder/mentor, a crisp demonstration plan and a real user problem. Do not cold-send a generic investor deck.  
 **Evidence:** https://deploy.report/investors/naval-ravikant
 
-### 16. Cyril Ebersweiler — 89/100
+### 16. Cyril Ebersweiler — 75/100
 **Type:** General Partner at SOSV and Managing Director of HAX; fund decision-maker, not a verified personal cheque.  
 **Evidence:** SOSV's official profile describes him as a global deep-tech investor with 250+ investments and HAX co-founder/Managing Director. Unbox Robotics' seed-round records include HAX and SOSV.  
 **Why this is highly relevant:** HAX is specifically built around hardware company formation, prototype engineering, manufacturing and early investment. That is much closer to O-01's needs than a generic software accelerator.  
@@ -164,7 +164,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** HAX/SOSV programme application; not an unsolicited personal cheque request.  
 **Evidence:** https://sosv.com/team/cyril-ebersweiler/ ; https://fundingdata.com/c/unboxrobotics
 
-### 17. Lachy Groom — 87/100
+### 17. Lachy Groom — 74/100
 **Type:** individual angel investor; co-founder of Physical Intelligence.  
 **Evidence:** Standard Bots' investor record lists Lachy Groom as an investor; he is also a co-founder of Physical Intelligence, the robotics foundation-model company. Investor trackers report a large individual angel portfolio and current investment activity in 2026.  
 **Why this is relevant:** experience with robotics as a product category, including industrial robotic arms and embodied intelligence.  
@@ -172,7 +172,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best Oceara angle:** mechanical/electrical systems, field constraints, real-world validation and an ambitious but narrow first deployment.  
 **Evidence:** https://multiples.vc/private-comps/standard-bots ; https://dealroom.co/people/lachy-groom/ ; https://www.cbinsights.com/investor/lachy-groom
 
-### 18. Tim Draper — 85/100
+### 18. Tim Draper — 73/100
 **Type:** founder/decision-maker at Draper Associates; fund-managed investment.  
 **Evidence:** Draper Associates' robotics portfolio includes Whelix at pre-seed (lead), as well as MightyFly and other robotic/autonomous systems. 2026 portfolio activity includes several robot makers and a pre-seed robotics/hardware round.  
 **Why this is relevant:** demonstrated willingness to back physical robotics before scale and exposure to autonomous transportation hardware.  
@@ -181,7 +181,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** Draper Associates official submission route; not a personal email guessed from the web.  
 **Evidence:** https://roboticsregistry.co/investors/draper-associates ; https://www.startupsraised.com/investors/draper-associates
 
-### 19. Tom Chi — 84/100
+### 19. Tom Chi — 72/100
 **Type:** Founder/Partner, At One Ventures; fund-managed investment.  
 **Evidence:** technical background includes physics, electrical engineering and robotics. At One Ventures' mission is deep tech with environmental benefits. Its portfolio includes MightyFly, an autonomous cargo aircraft, alongside climate and industrial hardware companies.  
 **Why this is relevant:** unusually strong overlap across robotics, engineering and climate impact. A hydropower inspection product would need a substantiated infrastructure-resilience or environmental benefit, not generic sustainability language.  
@@ -189,7 +189,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** At One Ventures official founder pitch process.  
 **Evidence:** https://www.atoneventures.com/team ; https://signal.nfx.com/investors/tom-chi ; https://roboticsregistry.co/companies/mightyfly
 
-### 20. Shahin Farshchi — 83/100
+### 20. Shahin Farshchi — 71/100
 **Type:** Partner at Lux Capital; fund decision-maker, not a verified personal cheque.  
 **Evidence:** Lux's official profile describes Shahin as an engineering-minded generalist who invests in robotics, automation, infrastructure, energy and hardware-heavy technology. The fund's early investments include Anduril, Applied Intuition, Auris, Impulse Space and Physical Intelligence.  
 **Why this is relevant:** technical hardware and robotics are central to the fund's actual portfolio, not a casual side interest.  
