@@ -103,13 +103,19 @@ Project status:
 
 Capability gap to close: mechanical design, waterproofing, propulsion / power integration, underwater controls and safe test operations. Oceara is seeking a hands-on technical co-founder or experienced engineering partner; no appointment is claimed.
 
-## 6. The ask
+## 6. Immediate ask and staged budget
 
-**₹10 lakh is the working envelope for the first integrated demonstrator.**
+**Immediate request: an engineering review and supervised route for a bounded Phase A discovery experiment.**
 
-This is a planning target that must be reconciled with an engineering-reviewed scope and dated supplier quotations.
+Phase A is a six-week, controlled-water experiment with a planning ceiling of **₹25,000**. It starts with a protected camera-and-light rig, tether/strain relief and a simple frame / marker-grid setup. Any propulsion or control component is included only if a qualified reviewer approves it. The purpose is to learn whether a known submerged target can be observed and documented repeatably under declared conditions—not to claim a completed or field-ready ROV.
 
-| Indicative use of funds | ₹ lakh |
+The ₹25,000 is a planning ceiling, not a supplier quotation or a request for an unconditional grant. The scope and spend will be revised after engineering review, facility availability and dated quotations are confirmed.
+
+**Later integrated demonstrator — separate, not requested for Phase A.**
+
+The founder has used an indicative planning envelope of approximately **₹10 lakh** for a later integrated tethered ROV build and controlled-water validation. This is a separate, unquoted planning target. It is not the immediate ask and must be rebuilt from an engineering-reviewed scope and comparable supplier quotations after the Phase A safety and evidence gates.
+
+| Indicative later-stage use of funds | ₹ lakh |
 |---|---:|
 | Frame + fabrication | 2.0 |
 | Propulsion, power + tether | 2.2 |
@@ -117,17 +123,9 @@ This is a planning target that must be reconciled with an engineering-reviewed s
 | Control + software integration | 1.5 |
 | Testing + safety | 1.0 |
 | Contingency + iteration | 1.6 |
-| **Total** | **10.0** |
+| **Total planning envelope** | **10.0** |
 
-The funding should support:
-1. Freezing subsystem choices against quotations.
-2. Building and integrating the tethered ROV.
-3. Bench and controlled-water tests.
-4. Documenting results and preparing a pilot proposal.
-
-Open to prototype grants, sponsored validation, engineering support and test-facility access. Oceara is not yet incorporated; this is not a public securities offer.
-
-Budget allocations are illustrative only, not vendor quotations or a final bill of materials.
+The immediate support sought is a qualified engineering reviewer, advice on the smallest safe experiment, access to appropriate fabrication/electronics resources, and a supervised controlled-water test route or referral. Oceara is open to prototype grants, sponsored validation and technical partnerships, subject to each programme's eligibility and terms.
 
 ## Supporting links
 
