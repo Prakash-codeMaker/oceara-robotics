@@ -1,0 +1,245 @@
+# Oceara Robotics — Lab, Funding and Partner Pipeline
+
+**As of:** 29 November 2026  
+**Purpose:** a source-backed pipeline for O-01 technical access, grants, test facilities, research opportunities, strategic partners and capital.  
+**Status convention:** a published programme is not automatically open, a contact is not a partnership, and an eligibility hypothesis is not an approval.
+
+## First priorities
+
+### 1. CSIR-CMERI — Underwater Robotics & Autonomous Systems Group (URASG)
+
+**Fit:** Highest-priority India lab route for design review and controlled-water testing.
+
+CSIR-CMERI officially lists an Underwater Robotics & Autonomous Systems Group and separate robotics facilities including a **shallow basin for testing underwater systems**, an underwater manipulator, AUV (up to 150m), actuators and underwater sensors. A list with facility charges is linked from the official page. This does not prove that the basin is bookable by an external student or that access is free.
+
+Public people listed on official CMERI pages:
+- Dr Sambhunath Nandy — URASG group lead; mechanical design and robotics; official profile: https://www.cmeri.res.in/user-details/1016
+- Dr Ranjit Ray — mechanical design / robotics and underwater systems; https://www.cmeri.res.in/
+- Dr Arpita Mukherjee — control / signal processing and sensor-fusion-relevant work; https://www.cmeri.res.in/
+- Dr Dibyendu Paul — electronics / communications and systems integration; https://www.cmeri.res.in/
+
+**Current state:** new direct approach required; no access agreement or collaboration claimed.
+
+**Ask:** a 20–30 minute technical scoping conversation; independent review of Rev A requirements, tether/power/enclosure/control assumptions; shallow-basin access rules, charges, safety documents and external-student route; whether a sponsored or supervised test is possible.
+
+**Evidence / links:**
+- URASG: https://www.cmeri.res.in/department/underwater-robotics-autonomous-systems-group
+- Robotics facilities / shallow basin: https://www.cmeri.res.in/research-facility-type/robotics-and-automation-facilities
+- Head profile: https://www.cmeri.res.in/user-details/1016
+
+**Next action:** send one tailored request to the group head, optionally copying one relevant technical scientist; ask for the right facility booking route. Do not send multiple generic messages to the same group.
+
+### 2. NIDHI PRAYAS 2.0 — individual innovator route
+
+**Fit:** Potentially the most directly relevant non-dilutive prototype route because the official individual-innovator page says an innovator without a startup can apply, if eligibility and IP conditions are met.
+
+Official DST page lists:
+- PRAYAS Centres (PCs): up to ₹20 lakh per innovator/startup.
+- Advance PRAYAS Centres (APCs): up to ₹40 lakh per innovator/startup.
+- Fabrication/prototyping infrastructure, technical mentorship, IP/legal assistance and industry/investor connects.
+
+Official innovator eligibility includes:
+- Individual innovator without a startup may apply.
+- Must show clear ownership or licensed right to use underlying IP.
+- Must be at least 18 and an Indian citizen.
+- Team applicants need an agreement identifying the lead innovator and IP ownership arrangement.
+- Individual grantees are encouraged to incorporate as DPIIT-recognised startups within 6–8 months after receiving support.
+- Total government grant funding already received and PRAYAS support limits apply.
+
+**Current state:** programme exists; a particular PC/APC's live intake, remaining allocation, selection schedule and O-01 fit must be confirmed. Do not treat the scheme page as proof of an open application window at a specific centre.
+
+**Next action:** contact the PRAYAS PMU and identify centres with mechanical/ROV/ocean/water-infrastructure capability. Ask which named PC/APC is accepting individual innovators now and the current application form, eligible cost heads, IP / college NOC requirements and disbursement model.
+
+**Official links:**
+- DST PRAYAS 2.0: https://nidhi.dst.gov.in/prayas2-0/
+- Innovator eligibility / portal: https://nidhi-prayas.org/innovators/
+- PMU / SINE: https://nidhi-prayas.org/
+
+### 3. IIT Madras — Marine Autonomous Vehicles Lab (MAV Lab) / Ocean Engineering
+
+**Fit:** Excellent research and technical mentorship match for controls, marine robotics, simulation, propulsion and field testing.
+
+The public MAV Lab site says it welcomes students interested in AI, control theory and hydrodynamics and describes marine vehicle design and field trials. It lists research positions and asks applicants for a CV and a short note.
+
+**Existing relationship:** Oceara has already contacted Dr Abhilash Somayajula more than once. Do not send another cold email. First reconcile the previous technical-review meeting with Prof M.A. Atmanand (scheduled 24 Nov, missed due to connection problem, then rescheduled for 25 Nov) and the existing MAV Lab thread. Check the calendar and inbox for actual outcome before any further message.
+
+**Next action:** if the prior discussion occurred, send a concise technical follow-up with a specific request for one reviewer, one relevant lab contact or a clearly scoped student collaboration. If it did not occur, own the missed meeting and request only one respectful reschedule if appropriate.
+
+Links:
+- https://www.mavlab.in/
+- https://www.mavlab.in/join-us/
+- https://www.mavlab.in/ra/
+- https://cmas.iitm.ac.in/
+
+### 4. IIT Ropar iHub-AWaDH
+
+**Fit:** Deep tech / cyber-physical systems / water technologies; their website describes startup support, testbed and technology-development routes.
+
+**Existing state:** in discussion. Dr Shreya Sharma has responded and looped in the Startup Team for preliminary review and an initial online discussion, if appropriate. The founder sent follow-ups; last known follow-up 27 Nov 2026. Do not send a duplicate generic email now.
+
+**Next action while waiting:** prepare a two-page technical / test request matched to the inspection-only alpha, remove stale debris-management language, and prepare questions on individual-innovator intake, facility access, student NOC/IP, prototype cost heads and current programme status.
+
+Links:
+- https://ihub-awadh.in/our-initiatives/
+- https://ihub-awadh.in/contact-us/
+- https://forms.gle/LNv3moGfzEqgUtCEA
+
+### 5. NIOT / MoES — underwater-systems expertise and student challenges
+
+**Fit:** National Institute of Ocean Technology is an important route for underwater vehicle, instrumentation, pressure-housing and marine systems expertise.
+
+**Existing state:** Oceara has already written to NIOT Director twice and copied a technology-challenge mailbox in prior outreach. Do not repeat the director-level request.
+
+**Potential routes to verify:**
+- Ask the relevant NIOT underwater-vehicle / instrumentation researcher for technical guidance or the correct referral.
+- Check the current status and eligibility of the National Student Challenge / Deep Ocean Mission AUV or ASV challenge. A published press release described undergraduate engineering teams, AUV pool demonstrations and a route for institutional ASV prototype support. Confirm that the current cycle is still accepting submissions and whether Oceara could participate through a genuine multi-student team / institution before investing application effort.
+
+**Next action:** use the published researcher contact only after confirming it on an official NIOT page or directory; ask one technical question about sensor / vehicle architecture and the current student challenge timeline.
+
+Link: https://www.niot.res.in/
+
+### 6. Robert Gordon University — ROV Pool (UK)
+
+**Fit:** potential external test facility if Indian lab access cannot be arranged or a later independent demonstration is useful.
+
+The university describes a 3m-deep ROV pool used for research and business training. External access, price, equipment compatibility, insurance, visa/travel and whether an Indian startup can book it must be confirmed. This is likely not the lowest-cost Phase A route.
+
+Link: https://www.rgu.ac.uk/life-at-rgu/learning-facilities/engineering-facilities/rov-pool
+
+## Funding and capital routes
+
+### A. NIDHI PRAYAS 2.0 — Priority A
+
+- **Instrument:** non-dilutive prototype grant with centre-provided infrastructure / mentorship.
+- **Individual founder:** explicitly possible under the published innovator eligibility, subject to age, citizenship and IP ownership.
+- **Potential ceiling:** PC up to ₹20L; APC up to ₹40L. These are maxima, not promised awards.
+- **Current blocker:** find a relevant centre accepting applications; verify project expenses, competitive process, funding caps and team/IP/NOC terms.
+- **Next step:** approach the PMU and selected named PCs/APCs. Do not submit a generic application without a live centre route.
+
+### B. DSIR-PRISM Phase I — Priority A, category decision pending
+
+- **Instrument:** government grant for individual innovators / startups subject to the scheme's rules and state nodal-centre process.
+- **Existing state:** GSBTM TOCIC has supplied a Phase I Category I format and had indicated a soft-copy proposal timeline; a written category clarification is pending because the full integrated demonstrator planning envelope is approximately ₹10L.
+- **Do not reuse an old debris-management budget.** Rebuild the inspection-only BOM from reviewer-approved scope and real supplier quotes.
+- **Linked issue:** #17.
+- **Next step:** obtain written category and cost-band confirmation; confirm current deadline, applicant eligibility, required contribution and IP/NOC docs before finalising.
+
+### C. iHub-AWaDH — Priority A, in discussion
+
+- **Instrument:** incubation, technical development, potential testbed/industry link and possible finance depending on exact programme and selection.
+- **Existing state:** Startup Team review and an initial online discussion were requested by its Partnerships team; no selection or funding is claimed.
+- **Next step:** prepare for the programme-fit call; do not resend a generic enquiry.
+
+### D. MITAoE — Priority B, future host-institute route
+
+- **Instrument:** MSME Incubation / Host Institute route.
+- **Existing state:** CEO Saylee Bidwai confirmed on 20 Nov that Oceara may apply with MITAoE as Host Institute when the next challenge is announced.
+- **Not an open intake, award or selection.**
+- **Next step:** clarify external-student eligibility, NOC/IP, host-institute responsibilities and next challenge timeline.
+
+### E. Cochin Shipyard USHUS / IIMK LIVE — Priority B, conditional
+
+- **Instrument:** startup / prototype / pilot support and potential investment described on official materials.
+- **Fit signal:** ROVs are named in the programme scope.
+- **Gates:** IIMK LIVE has published DPIIT-recognition requirement; Oceara is not incorporated and does not hold DPIIT recognition. Hydropower intake inspection is not automatically maritime-sector fit.
+- **Linked issue:** #61.
+- **Next step:** pre-screen only; ask about pre-incubation before DPIIT and hydropower-allied eligibility. No false eligibility declaration.
+
+### F. AMRUT 2.0 / India Water Pitch-Pilot-Scale Challenge — Priority C, currently not eligible
+
+- Published portal window: 10 Nov–15 Dec 2026; up to ₹20L staged support described.
+- Requires DPIIT-recognised startup and focuses urban water / used-water problem statements.
+- O-01 is pre-incorporation and targets hydropower infrastructure. Do not apply unless both the legal and actual-use-case fit change.
+- Linked issue: #63.
+
+### G. Deep Checks — later investor-routing candidate
+
+- Investor routing rather than a fund itself; broad hardtech roster. India founders may submit.
+- First submission restricts resubmission for six months; the deck-sharing terms are broad and no NDA is provided.
+- Do not rush the submission while the deck has no prototype, no validated buyer demand, and no engineering reviewer. Use only a public, non-confidential deck when ready.
+
+### H. HAX / SOSV — Priority B after team and proof
+
+- **Instrument:** hardtech accelerator/investment and access to hardware engineering ecosystem; investment terms are dilutive / contractual and should be reviewed.
+- **Fit:** physical robotics/hardware, industrial applications and engineering-intensive product.
+- **Critical gate:** SOSV says it expects a minimum two-person founding team; a solo founder must recruit a co-founder before it will fund and participate. Some locations require in-person participation. Do not submit as if Oceara already has a balanced team.
+- **Next step:** build a technical co-founder shortlist, validate customer pain and prepare a credible prototype plan. Review SAFE and incorporation implications before acceptance.
+
+Links:
+- https://sosv.com/apply/hax/
+- https://sosv.com/application-faqs/
+
+### I. Hello Tomorrow Global Challenge 2027 — not ready / team gate
+
+- Current public landing page shows a 30 Nov 2026 application deadline and €200K grand prize.
+- FAQ says applicants need at least a two-person team; unincorporated applicants can apply but funds are only transferred after incorporation.
+- Current public information is internally inconsistent (main landing page says deadline 30 Nov 2026 while an FAQ page still carries the prior 2026 edition text). O-01 is pre-prototype and solo-founder today.
+- **Decision:** do not rush a misrepresented application. Recheck deadline and team requirement only if an authentic second team member and a qualifying proof of concept exist.
+
+Links:
+- https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge
+- https://hello-tomorrow.org/faq-global-challenge/
+
+## Individual founder research access — not company funding
+
+### MBARI Summer Internship 2027
+
+MBARI's public internship programme describes 10 weeks of full-time research with its ROV/AUV, instrumentation and ocean-science teams. International applicants may be eligible but must arrange the required US work visa; MBARI says it does not cover visa costs or international travel.
+
+**Important live-status issue:** MBARI's pages have conflicting status text. The internship page describes 2027 applications and a 9 Feb 2027 deadline, but the How-to-Apply page currently says applications are closed. Verify directly before preparing / submitting. Do not treat this as confirmed open.
+
+Links:
+- https://www.mbari.org/about/careers/internships/
+- https://www.mbari.org/about/careers/internships/how-to-apply/
+
+### WHOI Summer Student Fellowship 2027
+
+Potential research / instrument exposure, but programme eligibility and academic-year status must be checked. The public eligibility page has a rising-senior requirement; do not invest in an application until Prakash's academic year and completed credits at internship start are reconciled.
+
+Link: https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/
+
+### TUM Environmental Robotics / PREP
+
+Potential academic research access with AUV/USV, underwater perception, sonar/camera, navigation, control and field tests. The listed programme expects at least three years of a Bachelor's degree completed by its start. Verify academic-year fit, exchange nomination and dates.
+
+Link: https://www.mirmi.tum.de/en/mirmi/student-programs/
+
+## Routes not to spend time on now
+
+| Programme | Why it is not an immediate route |
+|---|---|
+| Nordic Ocean Accelerator 2027 | Published deadline 30 Nov 2026 and validated product/service requirement; O-01 is pre-prototype. Revisit when a validated technology exists. |
+| Vinnova Baltic Marine Watchdog | Direct applicant needs an eligible EU/EFTA/UK entity and ownership conditions; Indian pre-incorporation Oceara does not qualify directly. Only consider through a real eligible European partner with a legitimate consortium role. |
+| OceanHub Africa 2027 | Revenue-generating blue-economy startups in Africa; Oceara is India-based and pre-revenue. |
+| Ocean Startup Challenge | Prior edition deadline passed and Canadian incorporation condition; not an open current route. |
+| AquaSphere 2026 | Published dates / deadline have passed and prior round eligibility restricted participating EU/Horizon-linked countries. |
+
+## New outreach queue — one tailored approach per institution
+
+| Priority | Organisation / target | Specific ask | Status |
+|---|---|---|---|
+| P0 | CSIR-CMERI URASG / Dr Sambhunath Nandy | Review O-01 and shallow-basin access / charge / safety procedure | Prepare direct first contact |
+| P0 | NIDHI PRAYAS PMU / SINE IIT Bombay | Name currently open PCs/APCs for an individual innovator in underwater robotics/water hardware | Prepare direct eligibility inquiry |
+| P1 | NIOT underwater-system researcher | Technical referral and confirm current student-challenge eligibility | Verify exact official contact; no duplicate director email |
+| P1 | Existing IIT Madras MAV Lab contact | Resolve prior meeting and request specific scoped follow-up | Existing relationship; check status before sending |
+| P1 | RGU ROV Pool | Quote and external-user requirements for a later test | Research route, not yet contacted |
+| P2 | HAX / SOSV | Reassess after authentic co-founder and customer evidence | Conditional |
+| P2 | MBARI / WHOI / TUM | Personal research / student experience, not company funding | Eligibility / application status check |
+
+## Application and diligence checklist
+
+Before any application:
+- Correct applicant name, legal status, age / citizenship requirements and incorporation status.
+- Exact project scope: inspection-only O-01 Rev A.
+- Technical risk and validation plan.
+- Reviewed, dated bill of materials and vendor quotations.
+- Project budget separated into Phase A and later demonstrator.
+- Milestone schedule, test evidence and safety controls.
+- College NOC and IP ownership / licensing.
+- Founder CV, academic records and genuine technical work.
+- Terms for grant ownership, IP, reporting, matching contribution, procurement, travel, tax, equity, SAFE, residency and exclusivity.
+- Non-confidential pitch deck and public repository; private files only where required and terms are reviewed.
+
+## Update log
+
+- **29 Nov 2026:** opened consolidated lab / funding pipeline; elevated CSIR-CMERI shallow basin and URASG; identified NIDHI PRAYAS 2.0 as an individual-innovator route; preserved existing IITM and AWaDH threads; added HAX, NIOT, RGU and international student-research routes with eligibility / status caveats.
