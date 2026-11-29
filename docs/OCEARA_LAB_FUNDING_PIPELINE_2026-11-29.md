@@ -269,6 +269,28 @@ FITT's published TIDE 2.0 page describes EiR eligibility for a resident undergra
 Link: https://www.fitt-iitd.com/fittnewweb/incubation/govt/tide-ii  
 Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/71
 
+### 8. University of Southampton — Maritime Robotics and Instrumentation Laboratory (MRIL)
+
+**Fit:** High technical relevance for O-01's future design review and controlled-water testing. The published MRIL facilities include a 4.3 × 2.5 × 1.4 m test/calibration tank with viewing ports and 1-tonne gantry, clean room for electronics / optical assembly, 3D printers, motion capture, working bays, a modified Hyball ROV with a 300 m tether and other maritime robotics platforms.
+
+**Contact:** B. Thornton, published on the official lab page: B.Thornton@soton.ac.uk.
+
+**Current state — 29 Nov 2026:** tailored email sent asking about external international founder / startup access, pre-build review, paid tank use, minimum prototype maturity, safety, booking, charges, IP and travel requirements. No response, lab access or collaboration is claimed.
+
+Official links:
+- https://www.southampton.ac.uk/research/facilities/maritime-robotics-instrumentation-laboratory
+- https://www.southampton.ac.uk/autonomous-systems/industry/index.page
+
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/73
+
+### 9. IIT Madras Incubation Cell — active pre-incubation conversation
+
+**Existing response:** Yamini (Associate – Startup Applications) replied on 23 Nov asking to schedule an initial call and requested a contact number. On 29 Nov, Prakash replied in the same thread asking for a Google Meet and noting that email is the best coordination route. No phone number has been shared and no meeting date has been set.
+
+**Next:** prepare for a discussion on external student-founder eligibility, current hardware/robotics programmes, technical/fabrication/test access, NOC/IP, time commitment, company incorporation, fees/equity and referral to IITM Marine Autonomous Vehicles Lab / Ocean Engineering.
+
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/74
+
 ## Individual founder research access — not company funding
 
 ### MBARI Summer Internship 2027
