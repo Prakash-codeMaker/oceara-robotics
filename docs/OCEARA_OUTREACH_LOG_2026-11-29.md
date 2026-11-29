@@ -95,3 +95,15 @@ The centre list linked from the public PRAYAS portal explicitly labels itself NI
 
 ### Deadline correction — National Startup Awards 6.0
 The official PIB launch notice says the application window was 27 October–20 November 2026. The student innovator category remains visible on Startup India's page, but the current 6.0 application window is closed. The 18+ Emerging Entrepreneur subcategory lists a ₹6 lakh winner/₹3 lakh runner-up; the student award's nomination process envisages 5–7 nominations per State/UT. Track the next edition/state nomination process; do not submit late. [Issue #98](https://github.com/Prakash-codeMaker/oceara-robotics/issues/98)
+
+
+### Student challenge outreach and status — 29 Nov 2026
+- **KIIT KAINOS 2026–27:** emailed info@sld.kiit.ac.in to clarify existing venture/IP/funding disclosure, final-year and female-member requirements, cross-institution rules and finalist travel. Team not yet formed or registered. The official call is free and closes 31 Dec 2026. Issue #96.
+- **GITAM Innovation Challenge 2026:** emailed gic@gitam.edu to clarify team size/eligibility, cross-university participation, pre-prototype hardware entry and IP/equity/fees. Team not registered and ₹699 team fee not paid. Issue #97.
+- **National Startup Awards 6.0:** no application was submitted. Official PIB says deadline 20 Nov 2026, now passed. Student-category details remain visible on the portal but cannot be treated as an open call. Issue #98.
+- **TAC Challenge 2027:** initial enquiry already sent; registration opens 1 Jan 2027 and team pays own travel/visa/accommodation/insurance. Issue #92.
+- **MATE ROV 2027:** registration opens 1 Dec 2026; Bengaluru region is listed with date/class TBD. No enquiry sent, no team or competition entry. Issue #99.
+- **RoboSub 2027:** AUV competition, registration 1 Dec 2026–1 Apr 2027, USD 1,750; no team or application. Issue #100.
+- **RoboBoat 2027:** ASV competition, deadline 1 Dec 2026, USD 1,500; not an O-01 fit and no team/application. Issue #100.
+- **Avinya'27:** energy startup call includes hydro/renewables but closed 15 Oct and requires DPIIT-recognised startup. Future-cycle watch only. Issue #101.
+- **Design for Bharat Open Challenge 2027:** page conflicts between “Registration Open” and a 31 Oct 2026 submission deadline; no submission made pending official clarification. Issue #101.
