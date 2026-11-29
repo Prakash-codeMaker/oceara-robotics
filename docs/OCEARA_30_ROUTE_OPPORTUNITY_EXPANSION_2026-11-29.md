@@ -154,3 +154,26 @@ Important 2.0 rules:
 - Physical hardware/PoC is in scope; pure software/service/student-internship funding is not.
 
 This clarification raises the priority of NOC/IP resolution and centre roster verification before any application.
+
+## Additional 8-route expansion beyond the 30 primary routes — checked 29 Nov 2026
+
+| Additional route | What it offers / fit | Current gate and action |
+|---|---|---|
+| 31. IIM Jammu DST iTBI Ignition Grant | Up to ₹10L for physical prototype, individual innovator/students 18+; potential excellent fit for O-01. | Page contradiction: “now open” but timeline ended 30 Jan 2026. Clarification sent to manager.itbi@iimj.ac.in. Issue #91. |
+| 32. TAC Challenge 2027 | International student subsea competition, ROV/hybrid/AUV, visual/pipeline inspection, docking/navigation; 7–11 June 2027, Norway. | Registration opens Jan 1 2027; 2-page concept and method statement; team pays all travel/visa/hotel/insurance; 2027 fee not yet shown. Enquiry sent. Issue #92. |
+| 33. Shell GameChanger | Continuous open submission for unproven energy technologies; seed funding, mentorship, market access. | Indirect hydropower asset-life extension fit; send non-confidential proposal only after independent review and operator evidence. Enquiry sent. Issue #93. |
+| 34. Shell E4 Smart Energy Track | Later-stage energy accelerator with Shell Technology Centre Bangalore access, mentoring and customer links. | 2026 call closed; official page states post-lab PoC typically TRL4–7; not eligible at O-01's current stage. Enquiry sent for next cohort. Issue #93. |
+| 35. MSME Design Scheme — Student Design Project | Government contributes 75% up to ₹2.5L for a genuine student design project sponsored by a beneficiary MSME; MSME pays balance and submits. | Not direct founder grant. Find a bona fide Udyam MSME with a real product-design need and written IP terms. Issue #94. |
+| 36. TDB Research Development and Innovation Fund / SLFM | Post-PoC finance for Indian legal entities at TRL4+, energy/deep-tech/robotics. | Not individual or concept-stage grant; future loan/equity financing only after incorporation and prototype validation. Issue #95. |
+| 37. DoT Digital Communication Innovation Square (DCIS) | Individual innovators are encouraged to apply; startup/MSME criteria must be met after selection, with listed support ceilings up to ₹50L (startup) / ₹2Cr (MSME). | No fit for generic O-01 telemetry; only consider if a genuinely novel underwater communication subsystem is independently developed and justified. Issue #95. |
+| 38. KIIT KAINOS 2026–27 | Free student team challenge; 2–4 UG students, at least one final-year and at least one woman, max two institutions; existing projects accepted with transparent prior IP/funding disclosures; 31 Dec deadline. | Strong student-validation route only if a real eligible team exists. KIIT provides support for approved finalist travel/accommodation/meals; registration requires member identity/college documents. Enquiry sent. Issue #96. |
+| 39. GITAM Innovation Challenge 2026 | Senior track, 2–6 current UG/PG/recent graduates from Indian institutions; idea/prototype/MVP; ₹699/team; 31 Dec deadline; pitch deck + 1-minute video; mentor bootcamp and incubation/awards. | Requires a real team and fee. Cross-college/IP/equity terms asked. Do not pay/register before all members approve. Issue #97. |
+| 40. National Startup Awards 6.0 — Student Innovator / Aspiring Entrepreneur | Student category has ₹25L total prize pool; Emerging Entrepreneurs (18+) category winner ₹6L / runner-up ₹3L; state/UT nomination stage 5–7 nominations. | **Closed**: PIB states the application window was 27 Oct–20 Nov 2026. Portal remains visible, but no late application. Track next edition/state nomination route. Issue #98. |
+
+## New student competition execution — 29 Nov 2026
+- KIIT KAINOS question sent to info@sld.kiit.ac.in (issue #96).
+- GITAM Innovation Challenge question sent to gic@gitam.edu (issue #97).
+- No team has been registered and no team fee paid.
+
+## Important current-status lesson
+A public application page can remain visible after the official call deadline, or show a stale “open” label. Always use the latest official notice with exact deadline before treating a route as open. This matters for IIM Jammu iTBI, GITAM, Shell E4 and National Startup Awards 6.0.
