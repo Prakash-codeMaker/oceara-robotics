@@ -66,23 +66,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** Planys / TVS Capital / a co-investor introduction.  
 **Evidence:** https://planystech.com/about-us/ ; https://fliarbi.com/investor/gopal-srinivasan/ ; https://www.tvscapital.in/team/
 
-### 5. Manish Singhal — 91/100
-**Type:** Founding Partner, Pi Ventures; investment decision-maker through a fund, not a verified personal cheque.  
-**Evidence:** Pi Ventures' recent portfolio activity includes Armatrix Seed (November 2026) and Peppermint Robotics Series A (November 2026). Armatrix builds robotic arms for industrial inspection and maintenance.  
-**Why this is unusually relevant:** one of the closest current portfolio matches for industrial robotic inspection, alongside active investment in physical robotics.  
-**Best Oceara angle:** wait until the inspection workflow is demonstrable, with engineering review, camera/lighting tests and operator requirements. Lead with a specific industrial use case, not a broad “underwater robot” ambition.  
-**Best approach:** Pi Ventures official pitch/contact process; warm intro from an Armatrix or Peppermint Robotics founder is preferable.  
-**Evidence:** https://vcinfo.io/investors/pi-ventures ; https://vcinfo.io/companies/armatrix.in
-
-### 6. Vishesh Rajaram — 90/100
-**Type:** Managing Partner, Speciale Invest; fund decision-maker, not a verified personal cheque.  
-**Evidence:** Speciale's investment network includes CynLr, ePlane, GalaxEye and Agnikul. Vishesh's tracked profile reports 45 investments and a focus on seed/pre-seed, with activity recorded in September 2026.  
-**Why this is relevant:** Speciale has repeatedly financed complex physical systems in robotics, aerospace, sensors and energy.  
-**Best Oceara angle:** a very clear technical wedge, proof plan, hardware BOM and defensible IP/know-how; show why a small, tethered inspection system can reach an early paid test without attempting full autonomy.  
-**Best approach:** Speciale Invest's official founder application route; request feedback on stage fit, not an immediate cheque.  
-**Evidence:** https://shizune.co/investors/profile/vishesh-rajaram ; https://dealroom.co/companies/cynlr/ ; https://dealroom.co/companies/galaxeye/
-
-### 7. Nalin Advani — 89/100
+### 5. Nalin Advani — 90/100
 **Type:** individual angel investor.  
 **Evidence:** recorded investments include CynLr, Botsync (robotic automation) and Posha/Nymble (robotic cooking/automation). The Nalin Advani portfolio tracker records six dated companies, including multiple robotics-adjacent businesses.  
 **Why this is relevant:** direct exposure to automation and robotics, including early-stage companies.  
@@ -90,7 +74,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** warm introduction through CynLr, Botsync or Posha founder/co-investor networks; otherwise a carefully tailored LinkedIn note.  
 **Evidence:** https://fliarbi.com/investor/nalin-advani/ ; https://www.cbinsights.com/investor/nalin-advani
 
-### 8. Prashant Pitti — 88/100
+### 6. Prashant Pitti — 89/100
 **Type:** individual angel investor; founder of Optimo Capital.  
 **Evidence:** tracked investment portfolio includes GalaxEye and The ePlane Company, both advanced-hardware companies; also SatSure. His investor profile lists nine portfolio companies.  
 **Why this is relevant:** experience with difficult hardware/sensor systems and the long path from engineering to deployment.  
@@ -98,7 +82,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** Optimo Capital / public angel investor profile; a warm intro through GalaxEye or ePlane founders will be much stronger than a cold deck.  
 **Evidence:** https://inc42.com/person/prashant-pitti/investments/ ; https://dealroom.co/companies/galaxeye/
 
-### 9. Nithin Kamath — 87/100
+### 7. Nithin Kamath — 87/100
 **Type:** individual investor and Rainmatter decision-maker; distinguish personal investments from Rainmatter's fund investments.  
 **Evidence:** Nithin is listed among GalaxEye's seed investors; his investment portfolio includes advanced-hardware company Agnikul as well.  
 **Why this is relevant:** exposure to hardware, sensing and energy/technology themes. Rainmatter's public thesis is broader than consumer software, but exact vehicle and current fit need confirmation.  
@@ -106,7 +90,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** Rainmatter's official founder pitch route, with a warm intro through GalaxEye/Agnikul founders if available. Do not assume the personal angel portfolio and Rainmatter investment committee are interchangeable.  
 **Evidence:** https://dealroom.co/companies/galaxeye/ ; https://inc42.com/person/nithin-kamath/investments/
 
-### 10. Lakshmi Narayanan — 85/100
+### 8. Lakshmi Narayanan — 85/100
 **Type:** individual angel investor; former Cognizant CEO.  
 **Evidence:** public portfolio records include AGNIT Semiconductors, Astrome Technologies, Grinntech and QpiAI. Tracked investment activity spans seed, angel and pre-seed stages, with a manufacturing/advanced-hardware component.  
 **Why this is relevant:** comfort with hardware-intensive engineering, manufacturing, semiconductors and systems, even if not a direct ROV portfolio.  
@@ -114,7 +98,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** warm introduction through AGNIT, Astrome or Grinntech networks; treat him primarily as an experienced co-investor/advisor prospect.  
 **Evidence:** https://inc42.com/person/lakshmi-narayanan/investments/ ; https://dealroom.co/companies/astrome/
 
-### 11. Ashish Kacholia — 84/100
+### 9. Ashish Kacholia — 84/100
 **Type:** individual angel investor / Lucky Investment Managers.  
 **Evidence:** Planys officially lists him among its supporters; Dealroom places him in the Planys Series A investor group. His tracked portfolio has manufacturing exposure and a high volume of investment activity, including 2026 deep-tech deals.  
 **Why this is relevant:** exact subsea inspection exposure through Planys plus broader engineering/manufacturing investment history.  
@@ -122,7 +106,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** a Planys or co-investor warm introduction, with a demonstrator and operator need.  
 **Evidence:** https://planystech.com/about-us/ ; https://dealroom.co/companies/planys/ ; https://shizune.co/investors/profile/ashish-kacholia
 
-### 12. Lashit Sanghvi — 82/100
+### 10. Lashit Sanghvi — 82/100
 **Type:** individual angel investor.  
 **Evidence:** Dealroom lists him as a Planys investor; his own tracked investment profile records 11 investments and activity in 2026.  
 **Why this is relevant:** direct exposure to underwater-inspection company Planys and continuing investment activity.  
@@ -130,7 +114,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** introductions through Planys and shared co-investors.  
 **Evidence:** https://dealroom.co/companies/planys/ ; https://www.cbinsights.com/investor/lashit-sanghvi
 
-### 13. Ranjan Pai — 80/100
+### 11. Ranjan Pai — 80/100
 **Type:** family-office decision-maker, MEMG Family Office; not verified as a personal individual cheque.  
 **Evidence:** Planys' official site lists Ranjan Pai among its supporters; Dealroom records MEMG Family Office in Planys' seed investor history.  
 **Why this is relevant:** same underwater ROV/inspection analogue.  
@@ -138,7 +122,7 @@ Important distinction: an investment attributed to an individual may actually ha
 **Best approach:** warm introduction through Planys, MEMG, or a shared investor. Present a clear commercial use case and a staged prototype plan.  
 **Evidence:** https://planystech.com/about-us/ ; https://app.dealroom.co/companies/planys_technologies
 
-### 14. Abhishek Goyal — 79/100
+### 12. Abhishek Goyal — 79/100
 **Type:** individual angel investor; co-founder of Tracxn.  
 **Evidence:** listed as a GalaxEye seed investor. Shizune tracks a large individual portfolio and investment participation at pre-seed/seed, but its data shows him as a follow rather than lead in the relevant statistics.  
 **Why this is relevant:** direct early investment in a complex sensor/hardware company and potential co-investor role.  
@@ -147,6 +131,22 @@ Important distinction: an investment attributed to an individual may actually ha
 **Evidence:** https://dealroom.co/companies/galaxeye/ ; https://shizune.co/investors/profile/abhishek-goyal
 
 ## Global investors and decision-makers
+
+### 13. Manish Singhal — 78/100
+**Type:** Founding Partner, Pi Ventures; investment decision-maker through a fund, not a verified personal cheque.  
+**Evidence:** Pi Ventures' recent portfolio activity includes Armatrix Seed (November 2026) and Peppermint Robotics Series A (November 2026). Armatrix builds robotic arms for industrial inspection and maintenance.  
+**Why this is unusually relevant:** one of the closest current portfolio matches for industrial robotic inspection, alongside active investment in physical robotics.  
+**Best Oceara angle:** wait until the inspection workflow is demonstrable, with engineering review, camera/lighting tests and operator requirements. Lead with a specific industrial use case, not a broad “underwater robot” ambition.  
+**Best approach:** Pi Ventures official pitch/contact process; warm intro from an Armatrix or Peppermint Robotics founder is preferable.  
+**Evidence:** https://vcinfo.io/investors/pi-ventures ; https://vcinfo.io/companies/armatrix.in
+
+### 14. Vishesh Rajaram — 77/100
+**Type:** Managing Partner, Speciale Invest; fund decision-maker, not a verified personal cheque.  
+**Evidence:** Speciale's investment network includes CynLr, ePlane, GalaxEye and Agnikul. Vishesh's tracked profile reports 45 investments and a focus on seed/pre-seed, with activity recorded in September 2026.  
+**Why this is relevant:** Speciale has repeatedly financed complex physical systems in robotics, aerospace, sensors and energy.  
+**Best Oceara angle:** a very clear technical wedge, proof plan, hardware BOM and defensible IP/know-how; show why a small, tethered inspection system can reach an early paid test without attempting full autonomy.  
+**Best approach:** Speciale Invest's official founder application route; request feedback on stage fit, not an immediate cheque.  
+**Evidence:** https://shizune.co/investors/profile/vishesh-rajaram ; https://dealroom.co/companies/cynlr/ ; https://dealroom.co/companies/galaxeye/
 
 ### 15. Naval Ravikant — 90/100
 **Type:** individual angel investor.  
