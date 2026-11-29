@@ -193,3 +193,35 @@ No replies had arrived yet to the new 29 Nov emails to KIIT KAINOS, GITAM Innova
 
 ### National Startup Awards 6.0 correction
 Official PIB notice says NSA 6.0 applications, including Student Innovator/Aspiring Entrepreneur, opened 27 Oct and closed **20 Nov 2026**. The Startup India web page remains visible and shows student-category information, but do not interpret that as a late application window. For 18+ students, the Emerging Entrepreneurs subcategory lists ₹6L winner / ₹3L runner-up within the ₹25L total student prize pool; the programme envisages 5–7 State/UT nominations. Track the next edition and state nomination pathway. Issue #98.
+
+## Non-grant execution playbook — 15 additional build/validation methods
+
+The opportunity list is complemented by a separate tactical playbook containing 15 ways to build evidence and reach a first demonstrator without waiting for a grant:
+
+https://github.com/Prakash-codeMaker/oceara-robotics/blob/main/docs/OCEARA_15_NON_GRANT_BUILD_PATHWAYS_2026-11-29.md
+
+Highest-leverage first sequence:
+1. Permissioned existing ROV video and inspection-record workflow test.
+2. Operator discovery and paid/sponsored workflow study.
+3. Borrow/rent an existing ROV for a supervised camera trial.
+4. Non-propelled protected camera/light rig in a controlled tank.
+5. Independent engineering review before propulsion purchases.
+6. College capstone/faculty-supported design.
+7. MSME Design Scheme student project for a real Udyam MSME beneficiary.
+8. Host-Institute MSME incubation route.
+9. Sponsored utility/EPC/O&M vendor experiment.
+10. OEM/white-label inspection evidence workflow with existing ROV operators.
+
+This is not a claim that any party has agreed to supply equipment, sample footage, facilities, sponsorship or pilot access. Each route needs written permission, scope, safety, data and IP terms.
+
+## Further student competition details
+
+- **MATE ROV 2027:** the official page schedules registration to open 1 December; Bengaluru is listed as an India regional host but date and classes are TBD. A world championship is listed for 24–26 June 2027 in Federal Way, Washington. See Issue #99.
+- **RoboSub 2027:** registration 1 December 2026–1 April 2027; USD 1,750 fee; minimum 3 members and at least 75% full-time students. AUV autonomy challenge, not the present tethered ROV. See Issue #100.
+- **RoboBoat 2027:** registration closes 1 December 2026; USD 1,500; minimum 3 members and at least 75% full-time students. Surface autonomy, not O-01; no entry unless separate USV team and budget. See Issue #100.
+- **Avinya'27:** official energy startup call includes hydro/renewables and energy operations but closed 15 October 2026 and requires DPIIT-recognised startup. Future-cycle only.
+- **Design for Bharat Open Challenge 2027:** product design showcase for Indian youth 18–29, individual or team up to three, free; official page has a status conflict (banner says open, timeline shows 31 October 2026 deadline). No late application without formal clarification. See Issue #101.
+
+## Master execution issue
+- 30 + 10 additional opportunity routes: Issue #89 and this document.
+- 15 non-grant pathways to first proof: Issue #102.
