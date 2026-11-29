@@ -78,7 +78,7 @@ Acceptance evidence: reviewer comments closed or consciously dispositioned, appr
 **Goal:** secure practical expertise and legitimate facility access, not just institutional endorsements.
 
 Priority routes:
-- CSIR-CMERI Underwater Robotics & Autonomous Systems Group and shallow-basin facility; University of Plymouth Autonomous Systems Test Laboratory / SSCS; WHOI OceanWorks as a formal international partnership route if stage and sector fit can be established.
+- CSIR-CMERI Underwater Robotics & Autonomous Systems Group and shallow-basin facility; University of Plymouth Autonomous Systems Test Laboratory / SSCS; University of Southampton MRIL; WHOI OceanWorks as a formal international partnership route if stage and sector fit can be established.
 - IIT Madras Marine Autonomous Vehicles Lab / Department of Ocean Engineering; continue existing threads without duplicating cold outreach.
 - NIOT underwater-vehicle researchers and its student challenge route, where still open and eligible.
 - IIT Ropar iHub-AWaDH; Startup Team has already been asked to review O-01 and arrange a discussion.
