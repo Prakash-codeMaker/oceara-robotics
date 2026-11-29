@@ -155,7 +155,7 @@ Important 2.0 rules:
 
 This clarification raises the priority of NOC/IP resolution and centre roster verification before any application.
 
-## Additional 8-route expansion beyond the 30 primary routes — checked 29 Nov 2026
+## Additional 10-route expansion beyond the 30 primary routes — checked 29 Nov 2026
 
 | Additional route | What it offers / fit | Current gate and action |
 |---|---|---|
