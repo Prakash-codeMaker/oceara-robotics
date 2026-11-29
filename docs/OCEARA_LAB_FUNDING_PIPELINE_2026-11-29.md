@@ -223,6 +223,31 @@ Links:
 - https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge
 - https://hello-tomorrow.org/faq-global-challenge/
 
+### I. MeitY TIDE 2.0 — CIIF Chitkara and FITT IIT Delhi
+
+**Fit:** ICT / robotics, infrastructure / environment / clean energy hardware and prototype support. Not a confirmed grant yet.
+
+#### CIIF Chitkara — current published pages, eligibility gates
+The current CIIF grant page displays "TIDE 2.0 Call is Open Now" and advertises up to ₹7 lakh for PoC-to-prototype/MVP development. However, its own eligibility text requires an Indian-registered **Private Limited Company or LLP**, Indian-citizen founders with at least 50% Indian shareholding, turnover below ₹25 lakh, and says DPIIT registration may be preferred. It excludes funding academic research / student internships and requires project IP/NOC and commercialisation intent.
+
+CIIF's TIDE EiR page separately displays "Call is Open Now" and advertises up to ₹30,000/month for up to 12 months (max ₹3.6 lakh; programme duration says 12–18 months based on milestones). The same page says an applicant must be a **graduate or final-year student not seeking placement**, under 25, register their own company within 3 months of acceptance, have no source of income and not be promoter/shareholder/beneficiary of another company. It also requires project IP ownership and college NOC/time commitment.
+
+**Current status:** two tailored enquiries sent 29 Nov to `neeraj.kumar@chitkarauniversity.edu.in` / `ciif@chitkara.edu.in` asking whether currently enrolled non-final-year students can access pre-incubation or a future EiR route and confirming actual deadline and terms. Do not submit an application while the academic-stage, incorporation, no-income, ownership and full-time requirements are unmet or unclear.
+
+Links:
+- https://www.chitkara.edu.in/ciif/tide-grant.php
+- https://chitkara.edu.in/ciif/tide-eir.php
+- https://www.chitkara.edu.in/ciif/incubate-with-us.php
+- MeitY's TIDE 2.0 incubator list: https://msh.meity.gov.in/tide/incubatorslist
+
+#### FITT IIT Delhi — parallel pre-screen
+FITT's published TIDE 2.0 page describes EiR eligibility for a resident undergraduate-degree holder or final-year student, full commitment and no other funding source; the grant route requires a validated PoC and an undergraduate degree holder/final-year student. Infrastructure/transportation, environment/clean-tech and clean energy are among the focus sectors. It advertises EiR support up to ₹4 lakh and grants up to ₹7 lakh, plus lab/workshop access and mentoring.
+
+**Current status:** enquiry sent 29 Nov to `tidefitt@gmail.com` asking whether there is a live or upcoming intake, whether a non-final-year B.Tech student can access pre-incubation, and whether an O-01 hydropower inspection use case fits. No response or active intake is yet confirmed.
+
+Link: https://www.fitt-iitd.com/fittnewweb/incubation/govt/tide-ii  
+Tracking issue: https://github.com/Prakash-codeMaker/oceara-robotics/issues/71
+
 ## Individual founder research access — not company funding
 
 ### MBARI Summer Internship 2027
