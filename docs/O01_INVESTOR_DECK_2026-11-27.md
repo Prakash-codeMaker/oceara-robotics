@@ -1,6 +1,7 @@
 # Oceara Robotics — O-01 investor overview
 
 **Prepared:** 27 November 2026  
+**Updated:** 29 November 2026  
 **Founder:** Prakash Chand Jain  
 **Location:** Pune, India  
 **Venture status:** Founder-led, unincorporated, pre-prototype
@@ -86,7 +87,7 @@ No signed customers, paid pilots or revenue are claimed. Customer segments and b
 
 Oceara is currently founder-led. The immediate team priority is practical mechanical, electrical and underwater-robotics capability.
 
-**Founder:** Prakash Chand Jain, third-year B.Tech IT student.
+**Founder:** Prakash Chand Jain, undergraduate B.Tech IT student.
 
 Founder strengths:
 - AI / ML and software systems.
